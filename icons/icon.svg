@@ -1,0 +1,11 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512">
+  <rect width="512" height="512" fill="#15191c"/>
+  <rect x="56" y="56" width="400" height="400" rx="56" fill="#1e2327" stroke="#2f363b" stroke-width="8"/>
+  <g fill="#9aa5a0"><circle cx="100" cy="100" r="10"/><circle cx="412" cy="100" r="10"/><circle cx="100" cy="412" r="10"/><circle cx="412" cy="412" r="10"/></g>
+  <circle cx="256" cy="232" r="118" fill="#0f2a1c"/>
+  <circle cx="256" cy="232" r="96" fill="#3ddc84"/>
+  <circle cx="256" cy="232" r="96" fill="none" stroke="#c9ffe0" stroke-width="6" opacity=".5"/>
+  <ellipse cx="222" cy="196" rx="34" ry="22" fill="#e6fff0" opacity=".7"/>
+  <rect x="146" y="374" width="220" height="44" rx="6" fill="#eef2f0"/>
+  <text x="256" y="410" text-anchor="middle" font-family="Barlow Condensed, Arial Narrow, sans-serif" font-weight="700" font-size="38" fill="#15191c" textLength="190" lengthAdjust="spacingAndGlyphs">SECTOR 7-G</text>
+</svg>
